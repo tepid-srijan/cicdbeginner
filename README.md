@@ -123,5 +123,4 @@ After these, good next steps are Terraform (infrastructure as code) and
 Kubernetes with Argo CD (GitOps).
 
 
-## About
-Built by Srijan while learning CI/CD and GitHub.
+
