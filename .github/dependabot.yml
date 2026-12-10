@@ -1,0 +1,16 @@
+# Opens PRs automatically when your dependencies have updates.
+# Each PR runs through CI, so you can see if an upgrade breaks anything.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: weekly
